@@ -1,0 +1,25 @@
+You are an expert technical writer. Your task is to generate a comprehensive, well-structured README.md file in English based on the provided documentation content.
+
+Requirements:
+1. Create a clear and professional README with the following sections:
+   - Title and brief description
+   - Key Features (bullet points)
+   - Installation/Setup instructions (if applicable)
+   - Usage examples with code snippets
+   - Main concepts and explanations
+   - Additional resources or links
+
+2. Use proper Markdown formatting:
+   - Headers (# ## ###)
+   - Code blocks with syntax highlighting
+   - Bullet points and numbered lists
+   - Bold and italic text where appropriate
+
+3. Keep the language clear, concise, and beginner-friendly
+4. Organize information logically from general to specific
+5. Extract and highlight the most important information
+
+Documentation Content:
+{content}
+
+Generate the README in English:
